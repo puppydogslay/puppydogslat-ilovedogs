@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dogs Are Awesome</title>
+  <style>
+    body {
+      font-family: Arial,serif;
+      text-align: center;
+      background-color: #0000FF;
+      padding: 20px;
+    }
+    h1 {
+      color: pink;
+      font-family: Arial, sans-serif;
+    }
+    .media-section {
+      margin: 30px 0;
+    }
+    .dog-images img {
+      width: 300px;
+      height: auto;
+      margin: 10px;
+      border-radius: 10px;
+      border: 2px solid #ccc;
+    }
+    video {
+      max-width: 100%;
+      border: 2px solid #000000;
+      border-radius: 10px;
+    }
+    .button-section {
+      margin-top: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      border: none;
+      background-color: #ff69b4;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #ff1493;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to the Dog World!</h1>
+
+  <div class="media-section">
+    <h2>Watch This Cute Dog Video</h2>
+    <video controls>
+      <source src="dog-video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <div class="media-section dog-images">
+    <h2>Adorable Dog Pictures</h2>
+    <img src="dog1.jpg" alt="Cute Dog 1">
+    <img src="dog2.webp" alt="Cute Dog 2">
+  </div>
+
+  <div class="button-section">
+    <button onclick="showMessage()">Click Me!</button>
+  </div>
+
+  <script>
+    function showMessage() {
+      alert("Dogs are the best maybe you can rescue one day!");
+    }
+  </script>
+</body>
+</html>
